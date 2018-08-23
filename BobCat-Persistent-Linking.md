@@ -7,7 +7,7 @@ Web Services offers a persistent linking URI scheme which links standard and loc
 - http://library.nyu.edu/persistent/isbn/0810844915?institution=cu
 - http://library.nyu.edu/persistent/issn/1077-7032?institution=cu
 
-### Alternative syntax:
+### Deprecated syntax:
 
 - http://library.nyu.edu/persistent/?institution=nyu&lcn=000723081
 - http://library.nyu.edu/persistent/?institution=ns&oclc=51769109
