@@ -2,7 +2,10 @@ Web Services offers a persistent linking URI scheme which links standard and loc
 
 ## Examples
 
+Target: `fulldisplay` record
 - http://library.nyu.edu/persistent/lcn/nyu_aleph000723081?institution=nyu
+
+Target: `mode=advanced` search query
 - http://library.nyu.edu/persistent/oclc/51769109?institution=ns
 - http://library.nyu.edu/persistent/isbn/0810844915?institution=cu
 - http://library.nyu.edu/persistent/issn/1077-7032?institution=cu
